@@ -645,3 +645,25 @@ body {
   bottom: 10%;
   left: 10%;
 }
+ .scroll-to-top {
+  position: fixed;
+  background-color: #213B52;
+  color: white !important;
+  bottom: 5%;
+  right: 5%;
+  height: 35px;
+  width: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+
+  &:hover {
+    background-color: #f4a000;
+  }
+ }
+  .scroll-to-top i {
+    color: white !important;
+    font-size: 20px;
+    margin-top: 3px;
+  }
